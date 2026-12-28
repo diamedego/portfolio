@@ -1,0 +1,6 @@
+// Publicación en Cloudflare (Workers con archivos estáticos): sirve la carpeta public/ tal cual.
+{
+  "name": "portfolio",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./public" }
+}
