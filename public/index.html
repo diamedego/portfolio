@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diamela Dego | Process improvement engineer and data analyst</title>
+<meta name="description" content="Diamela Dego is a process improvement engineer and data analyst. Featured project: Super Niño, a flood risk observatory for Argentina built end to end with Python, SQL and Claude Code.">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diamela Dego | Process improvement engineer and data analyst">
+<meta property="og:description" content="Featured project: Super Niño, a flood risk observatory for Argentina, with a 15-day forecast for 2,282 local governments.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f1eee6'/%3E%3Crect x='3' y='21' width='4' height='7' fill='%232f9a4f'/%3E%3Crect x='9' y='17' width='4' height='11' fill='%2394cf5c'/%3E%3Crect x='15' y='13' width='4' height='15' fill='%23f6dc8a'/%3E%3Crect x='21' y='9' width='4' height='19' fill='%23f29a5c'/%3E%3Crect x='27' y='5' width='3' height='23' fill='%23d2362d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Raleway:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --paper: #f1eee6;
+  --paper-2: #f8f6f0;
+  --ink: #1b2a30;
+  --muted: #566368;
+  --line: #d6cfbf;
+  --line-strong: #b9b19e;
+  --teal: #0d5a6b;
+  --teal-deep: #0a4553;
+  --teal-soft: #e1ecee;
+  --r1: #2f9a4f;
+  --r2: #94cf5c;
+  --r3: #f6dc8a;
+  --r4: #f29a5c;
+  --r5: #d2362d;
+  --grid: rgba(27, 42, 48, 0.045);
+  --head: "Raleway", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--ink);
+  font: 400 1.0625rem/1.65 var(--body);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--teal); text-underline-offset: 3px; }
+a:hover { color: var(--teal-deep); }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+
+.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 32px); }
+
+.skip { position: absolute; left: -999px; top: 8px; background: var(--teal); color: #fff; padding: 8px 14px; z-index: 10; }
+.skip:focus { left: 8px; }
+
+.label {
+  font: 500 0.75rem/1.4 var(--mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 0;
+}
+
+/* Header */
+.site-header { padding-block: 22px; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.wordmark { font: 700 0.95rem/1 var(--head); letter-spacing: 0.34em; text-transform: uppercase; color: var(--ink); text-decoration: none; }
+.site-nav { display: flex; gap: 22px; flex-wrap: wrap; }
+.site-nav a { font: 500 0.75rem/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); text-decoration: none; padding-block: 6px; }
+.site-nav a:hover { color: var(--teal); }
+
+/* Hero */
+.hero { padding-block: 40px 80px; }
+.hero-grid { display: grid; gap: 48px; align-items: center; }
+@media (min-width: 920px) { .hero-grid { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.1fr); } }
+.hero h1 {
+  font: 700 clamp(1.95rem, 1.15rem + 2.2vw, 2.75rem)/1.12 var(--head);
+  letter-spacing: -0.01em;
+  margin: 16px 0 20px;
+  text-wrap: balance;
+}
+.hero p.lead { font-size: 1.15rem; color: var(--ink); max-width: 34em; margin: 0 0 28px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  font: 500 0.78rem/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 14px 18px; border: 1px solid var(--teal); border-radius: 2px;
+  color: var(--teal); background: transparent; text-decoration: none;
+  transition: background-color .15s, color .15s;
+}
+.btn:hover { background: var(--teal-soft); color: var(--teal-deep); }
+.btn.primary { background: var(--teal); color: #fff; }
+.btn.primary:hover { background: var(--teal-deep); color: #fff; }
+.where { font: 400 0.78rem/1.4 var(--mono); letter-spacing: 0.08em; color: var(--muted); margin: 28px 0 0; text-transform: uppercase; }
+
+.scale { margin-top: 22px; }
+.scale-bar { display: grid; grid-template-columns: repeat(5, 1fr); height: 6px; }
+.scale-bar span:nth-child(1) { background: var(--r1); }
+.scale-bar span:nth-child(2) { background: var(--r2); }
+.scale-bar span:nth-child(3) { background: var(--r3); }
+.scale-bar span:nth-child(4) { background: var(--r4); }
+.scale-bar span:nth-child(5) { background: var(--r5); }
+.scale-meta { display: flex; justify-content: space-between; font: 400 0.7rem/1 var(--mono); letter-spacing: 0.1em; color: var(--muted); margin-top: 8px; text-transform: uppercase; }
+
+/* Figures */
+.frame { margin: 0; border: 1px solid var(--line-strong); background: var(--paper-2); padding: 8px; }
+.frame img { border: 1px solid var(--line); }
+.frame figcaption { font: 400 0.75rem/1.5 var(--mono); letter-spacing: 0.05em; color: var(--muted); padding: 10px 4px 2px; }
+.frame figcaption b { font-weight: 500; color: var(--ink); letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* Sections */
+section.block { border-top: 1px solid var(--line-strong); padding-block: 80px; }
+.block h2 { font: 700 clamp(1.7rem, 1.2rem + 1.8vw, 2.4rem)/1.15 var(--head); letter-spacing: -0.01em; margin: 12px 0 18px; text-wrap: balance; }
+.block h3 { font: 700 1.2rem/1.25 var(--head); margin: 0 0 10px; }
+.intro { max-width: 46rem; font-size: 1.1rem; margin: 0 0 28px; }
+.intro p { margin: 0 0 14px; }
+
+.meta { display: grid; gap: 1px; background: var(--line-strong); border: 1px solid var(--line-strong); margin: 32px 0 0; grid-template-columns: repeat(4, 1fr); }
+.meta div { background: var(--paper-2); padding: 14px 16px; min-width: 0; }
+.meta dt { font: 500 0.7rem/1.3 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
+.meta dd { margin: 0; font-weight: 500; font-size: 0.98rem; line-height: 1.4; }
+@media (max-width: 800px) { .meta { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 420px) { .meta { grid-template-columns: 1fr; } }
+
+.stats { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1px; background: var(--line-strong); border: 1px solid var(--line-strong); margin-top: 40px; }
+.stat { background: var(--paper-2); padding: 22px 20px; grid-column: span 2; min-width: 0; }
+.stat .n { display: block; font: 700 clamp(1.9rem, 1.4rem + 1.4vw, 2.5rem)/1 var(--head); color: var(--teal); font-variant-numeric: tabular-nums; margin-bottom: 10px; }
+.stat .t { font-size: 0.93rem; line-height: 1.45; color: var(--muted); display: block; }
+@media (min-width: 1000px) { .stats { grid-template-columns: repeat(5, 1fr); } .stat { grid-column: span 1; } }
+@media (max-width: 620px) { .stats { grid-template-columns: repeat(2, 1fr); } .stat { grid-column: span 1; } .stat:last-child { grid-column: span 2; } }
+
+.cols { display: grid; gap: 20px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 40px; }
+@media (max-width: 860px) { .cols { grid-template-columns: 1fr; } }
+.card { background: var(--paper-2); border: 1px solid var(--line-strong); padding: 26px 24px 28px; }
+.card .num { font: 500 0.75rem/1 var(--mono); letter-spacing: 0.14em; color: var(--teal); display: block; margin-bottom: 18px; }
+.card p { margin: 0; color: var(--ink); font-size: 1rem; }
+.card p + p { margin-top: 12px; }
+
+/* Gallery */
+.gallery { display: grid; gap: 24px; margin-top: 40px; }
+.gallery .pair { display: grid; gap: 24px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 760px) { .gallery .pair { grid-template-columns: 1fr; } }
+.phones { display: grid; gap: 16px; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 760px; margin-inline: auto; }
+.phones img { border: 1px solid var(--line-strong); border-radius: 16px; background: var(--paper-2); }
+.phones-wrap { border: 1px solid var(--line-strong); background: var(--paper-2); padding: 28px 20px 8px; }
+.phones-wrap p { font: 400 0.75rem/1.5 var(--mono); letter-spacing: 0.05em; color: var(--muted); text-align: center; margin: 18px 0 14px; }
+.phones-wrap p b { font-weight: 500; color: var(--ink); letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* Steps */
+.steps { list-style: none; margin: 40px 0 0; padding: 0; display: grid; gap: 28px; grid-template-columns: repeat(4, minmax(0, 1fr)); counter-reset: step; }
+@media (max-width: 960px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+.steps li { border-top: 3px solid var(--teal); padding-top: 16px; }
+.steps .k { font: 500 0.75rem/1 var(--mono); letter-spacing: 0.14em; color: var(--muted); display: block; margin-bottom: 10px; }
+.steps p { margin: 0; font-size: 0.98rem; }
+
+/* Validation */
+.checks { margin-top: 36px; border: 1px solid var(--line-strong); background: var(--paper-2); }
+.row { display: grid; grid-template-columns: 0.8fr 1fr 1.5fr; gap: 24px; padding: 20px 24px; border-top: 1px solid var(--line); }
+.row:first-child { border-top: 0; }
+.row.head { background: var(--teal-soft); padding-block: 12px; border-top: 0; }
+.row.head span { font: 500 0.72rem/1.3 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-deep); }
+.row > * { min-width: 0; }
+.row .c { font-weight: 600; }
+.row .r { color: var(--muted); font-size: 0.95rem; }
+.row .res strong { color: var(--teal-deep); font-weight: 600; }
+@media (max-width: 800px) {
+  .row { grid-template-columns: 1fr; gap: 8px; }
+  .row.head { display: none; }
+  .row [data-l]::before { content: attr(data-l); display: block; font: 500 0.68rem/1.3 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; font-weight: 500; }
+}
+.note { margin: 28px 0 0; padding: 20px 24px; border-left: 4px solid var(--r4); background: var(--paper-2); border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); max-width: 52rem; }
+.note h3 { font-size: 1rem; margin-bottom: 6px; }
+.note p { margin: 0; font-size: 0.98rem; }
+
+/* Stack */
+.stack { display: grid; gap: 22px; margin-top: 32px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 860px) { .stack { grid-template-columns: 1fr; } }
+.stack h3 { font: 500 0.72rem/1.3 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.tags li { font: 400 0.82rem/1 var(--mono); padding: 8px 11px; border: 1px solid var(--line-strong); background: var(--paper-2); }
+
+/* About */
+.about { display: grid; gap: 32px; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: start; }
+@media (max-width: 860px) { .about { grid-template-columns: 1fr; } }
+.about p { margin: 0 0 14px; max-width: 38rem; }
+.contact { background: var(--paper-2); border: 1px solid var(--line-strong); padding: 24px; }
+.contact ul { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 4px; }
+.contact a { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); text-decoration: none; font-weight: 500; }
+.contact li:first-child a { border-top: 0; }
+.contact a span { font: 400 0.75rem/1.6 var(--mono); letter-spacing: 0.08em; color: var(--muted); }
+
+footer { border-top: 1px solid var(--line-strong); padding-block: 28px 40px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font: 400 0.75rem/1.6 var(--mono); letter-spacing: 0.06em; color: var(--muted); }
+footer p { margin: 0; }
+</style>
+</head>
+<body>
+<a class="skip" href="#project">Skip to the project</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="#top">Diamela Dego</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#project">Project</a>
+      <a href="#validation">Validation</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="label">Process improvement engineer · Data analyst</p>
+        <h1>I improve industrial processes with Lean and data, and I build the tools to do it.</h1>
+        <p class="lead">More than five years in industrial operations, coordinating improvement projects and building dashboards and automations. In my own projects, I build analytics end to end, with Claude Code as my programming assistant.</p>
+        <div class="actions">
+          <a class="btn primary" href="#project">See the project</a>
+          <a class="btn" href="https://www.linkedin.com/in/diamela-dego" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/diamedego" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <p class="where">Buenos Aires, Argentina</p>
+      </div>
+      <figure class="frame">
+        <a href="https://mapa-de-riesgo-super-nino.diamedego.workers.dev" target="_blank" rel="noopener">
+          <img src="assets/img/01_risk_map.jpg" width="1600" height="1000" alt="Super Niño national flood risk map of Argentina, with a risk gauge and indicators for the selected day" fetchpriority="high">
+        </a>
+        <figcaption><b>Sheet 01 · National risk map</b><br>Select the image to open the live site.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="project">
+    <div class="wrap">
+      <p class="label">Project · Independent · 2026</p>
+      <h2>Super Niño: a flood risk observatory for Argentina</h2>
+      <div class="intro">
+        <p>El Niño is associated with above-normal rain in the Litoral and Pampas regions of Argentina, and the current event is expected to last through 2026-27. The public data needed to judge flood risk locally exists, but it is spread across dozens of sources with different formats and update schedules.</p>
+        <p>Super Niño brings that data together into one day-by-day risk estimate that can be compared across municipalities, and it states how accurate that estimate is.</p>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="https://mapa-de-riesgo-super-nino.diamedego.workers.dev" target="_blank" rel="noopener">Open the live site</a>
+        <a class="btn" href="https://github.com/diamedego/Mapa-de-riesgo-super-ni-o" target="_blank" rel="noopener">Code on GitHub</a>
+        <a class="btn" href="https://mapa-de-riesgo-super-nino.diamedego.workers.dev/documentacion/" target="_blank" rel="noopener">Documentation (Spanish)</a>
+      </div>
+
+      <dl class="meta">
+        <div><dt>Role</dt><dd>Sole author, from data to web app</dd></div>
+        <div><dt>Assistant</dt><dd>Claude Code</dd></div>
+        <div><dt>Status</dt><dd>Live, data refreshed automatically</dd></div>
+        <div><dt>Data</dt><dd>Public sources only</dd></div>
+      </dl>
+
+      <div class="stats">
+        <div class="stat"><span class="n">2,282</span><span class="t">local governments with a daily risk forecast</span></div>
+        <div class="stat"><span class="n">66,515</span><span class="t">census tracts, for risk at neighborhood scale</span></div>
+        <div class="stat"><span class="n">15 days</span><span class="t">forecast horizon, day by day</span></div>
+        <div class="stat"><span class="n">82%</span><span class="t">of rainfall reproduced in 109 storms of 100 mm or more</span></div>
+        <div class="stat"><span class="n">76%</span><span class="t">of the water seen by radar detected in the 2023 Concordia flood</span></div>
+      </div>
+
+      <div class="cols">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Day-by-day risk forecast</h3>
+          <p>For every local government and census tract, risk combines probability and impact on a scale from 0 to 10.</p>
+          <p>Probability comes from an ensemble of 50 rainfall forecasts compared against local thresholds, river level forecasts corrected with measuring stations, and the official warnings in force. Impact is the population exposed.</p>
+          <div class="scale" aria-hidden="true">
+            <div class="scale-bar"><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="scale-meta"><span>Very low</span><span>Very high</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Flood simulator in the browser</h3>
+          <p>A two-dimensional hydraulic model runs on real terrain and is drawn in 3D.</p>
+          <p>It can replay the most severe storm of each El Niño event since 1997-98, or simulate the next 15 days starting from today's conditions, with likely and pessimistic scenarios.</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Documented method</h3>
+          <p>The full methodology is online: equations, parameters, data sources, validation and limitations.</p>
+          <p>Anyone can check how the numbers are produced, not only use the map.</p>
+        </article>
+      </div>
+
+      <div class="gallery">
+        <figure class="frame">
+          <img src="assets/img/03_flood_simulator.jpg" width="1600" height="1000" loading="lazy" alt="Flood simulator showing the 2023-24 Uruguay River flood in Concordia on a 3D terrain model">
+          <figcaption><b>Sheet 02 · Flood simulator</b><br>The Uruguay River flood of the 2023-24 El Niño in Concordia, on a 3D terrain model.</figcaption>
+        </figure>
+        <div class="pair">
+          <figure class="frame">
+            <img src="assets/img/02_risk_by_census_tract.jpg" width="1600" height="1000" loading="lazy" alt="Flood risk by census tract in Concordia, Entre Ríos">
+            <figcaption><b>Risk by census tract</b><br>Closer zoom on Concordia, Entre Ríos.</figcaption>
+          </figure>
+          <figure class="frame">
+            <img src="assets/img/03b_flood_simulator_jujuy.jpg" width="1600" height="1000" loading="lazy" alt="Flood simulator in San Salvador de Jujuy on steep terrain">
+            <figcaption><b>Steep terrain</b><br>San Salvador de Jujuy, with about 200 m of relief inside the 3 km circle.</figcaption>
+          </figure>
+        </div>
+        <div class="phones-wrap">
+          <div class="phones">
+            <img src="assets/img/07_mobile.jpg" width="780" height="1688" loading="lazy" alt="Super Niño risk map on a mobile phone">
+            <img src="assets/img/07b_mobile_census_tracts.jpg" width="780" height="1688" loading="lazy" alt="Risk by census tract on a mobile phone">
+            <img src="assets/img/07c_mobile_simulator.jpg" width="780" height="1688" loading="lazy" alt="Flood simulator on a mobile phone">
+          </div>
+          <p><b>Mobile</b> · Risk map, risk by census tract and flood simulator on a phone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="wrap">
+      <p class="label">How it works</p>
+      <h2>From scattered public data to one risk number per place</h2>
+      <ol class="steps">
+        <li>
+          <span class="k">01 · Collect</span>
+          <p>Weather and river forecasts, rain gauges, satellites that measure rainfall and surface water, terrain models and the national census. All public.</p>
+        </li>
+        <li>
+          <span class="k">02 · Process</span>
+          <p>Python and GeoPandas for geographic data, Google Earth Engine for satellite imagery, and a layered SQL model (bronze, silver, gold) in DuckDB.</p>
+        </li>
+        <li>
+          <span class="k">03 · Model</span>
+          <p>Probability and impact are calculated for each area. The warning thresholds were calibrated against the official warnings of the national weather service.</p>
+        </li>
+        <li>
+          <span class="k">04 · Publish</span>
+          <p>GitHub Actions refreshes the data on a schedule, and the web app is served from Cloudflare Workers.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="validation">
+    <div class="wrap">
+      <p class="label">Validation</p>
+      <h2>How I checked it</h2>
+      <div class="intro">
+        <p>A forecast is only useful if you know how wrong it can be. Each component was compared against observations, and the weak points are reported too.</p>
+      </div>
+      <div class="checks" role="table" aria-label="Validation results">
+        <div class="row head" role="row"><span role="columnheader">Component</span><span role="columnheader">Compared against</span><span role="columnheader">Result</span></div>
+        <div class="row" role="row">
+          <div class="c" role="cell" data-l="Component">Rainfall of past storms</div>
+          <div class="r" role="cell" data-l="Compared against">482 storms recorded at 235 rain gauges</div>
+          <div class="res" role="cell" data-l="Result">For the 109 storms of 100 mm or more, the satellite rainfall product I adopted reproduces <strong>82%</strong> of the measured rainfall, against <strong>60%</strong> for the ERA5 reanalysis.</div>
+        </div>
+        <div class="row" role="row">
+          <div class="c" role="cell" data-l="Component">River flooding</div>
+          <div class="r" role="cell" data-l="Compared against">Sentinel-1 radar, Uruguay River flood at Concordia, November 2023</div>
+          <div class="res" role="cell" data-l="Result">The model detects <strong>76%</strong> of the water observed by the radar. Part of the false alarms are flooded urban blocks that the radar cannot register between buildings.</div>
+        </div>
+        <div class="row" role="row">
+          <div class="c" role="cell" data-l="Component">Warning thresholds</div>
+          <div class="r" role="cell" data-l="Compared against">Official warnings in force, 43 days</div>
+          <div class="res" role="cell" data-l="Result">After calibration, the model matched the national weather service in <strong>68%</strong> of the local governments under warning on 17 November 2026 (1,395 of 2,038), against <strong>11%</strong> before.</div>
+        </div>
+        <div class="row" role="row">
+          <div class="c" role="cell" data-l="Component">Rainfall forecast</div>
+          <div class="r" role="cell" data-l="Compared against">Observed rainfall, 48 verified days</div>
+          <div class="res" role="cell" data-l="Result">Correlation of <strong>0.68</strong> at 0 to 3 days and <strong>0.10</strong> at 8 to 15 days, so the risk of each day is presented as a forecast whose uncertainty grows with lead time.</div>
+        </div>
+      </div>
+      <aside class="note">
+        <h3>Limits</h3>
+        <p>Short urban ponding (a few hours) could not be validated with satellite data, the public 30 m terrain models do not resolve streets or kerbs, and the model does not include the storm-drain network. It is an experimental tool, not an official forecast. In an emergency, follow Civil Defense, the National Meteorological Service and the National Water Institute.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="stack">
+    <div class="wrap">
+      <p class="label">Built with</p>
+      <h2>Tools behind the project</h2>
+      <div class="stack">
+        <div>
+          <h3>Data</h3>
+          <ul class="tags"><li>Python</li><li>pandas</li><li>GeoPandas</li><li>NumPy</li><li>Google Earth Engine</li><li>SQL</li><li>DuckDB</li></ul>
+        </div>
+        <div>
+          <h3>Automation</h3>
+          <ul class="tags"><li>GitHub Actions</li><li>Cloudflare Workers</li><li>Claude Code</li></ul>
+        </div>
+        <div>
+          <h3>Web</h3>
+          <ul class="tags"><li>JavaScript</li><li>MapLibre GL</li><li>three.js</li><li>HTML and CSS</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap about">
+      <div>
+        <p class="label">About</p>
+        <h2>An engineer who likes where process and data meet</h2>
+        <p>My day job is industrial process improvement: coordinating projects between areas, finding where time and cost are lost, and building the dashboards and automations that keep the gains in place.</p>
+        <p>Super Niño is the same way of working applied to a public problem. I built it on my own, with Claude Code as my programming assistant, and I review and test every change myself.</p>
+      </div>
+      <div class="contact">
+        <p class="label">Contact</p>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/diamela-dego" target="_blank" rel="noopener">LinkedIn <span>/in/diamela-dego</span></a></li>
+          <li><a href="https://github.com/diamedego" target="_blank" rel="noopener">GitHub <span>/diamedego</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Diamela Dego · Buenos Aires, Argentina</p>
+    <p>Super Niño is an experimental tool and not an official forecast.</p>
+  </div>
+</footer>
+</body>
+</html>
